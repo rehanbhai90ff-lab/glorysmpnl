@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "loggykabot",
   "bot-account": {
     "username": "DarkZyroxBot1.0",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "glorysmpnl.aternos.me",
+    "port": 12377,
     "version": "1.20.1",
     "try-creative": false
   },
